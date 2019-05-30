@@ -43,4 +43,4 @@ Minesweeper
 Apache License Version 2.0
 ***
 ## 버그들
-이곳 참조
+[이곳](https://github.com/HyeIn-Kim/MineSweeper/wiki/%EB%B2%84%EA%B7%B8) 참조
