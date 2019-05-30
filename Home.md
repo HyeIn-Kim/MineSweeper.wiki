@@ -21,7 +21,7 @@ github에서 MineSweeper OSS를 선택하고 원격 저장소를 생성하였다
 Minesweeper
 ***
 ## 플레이 방법
-이곳 참조
+[이곳](https://github.com/HyeIn-Kim/MineSweeper/wiki/How-to-Play) 참조
 ***
 ## 기여방법
 이곳 참조
